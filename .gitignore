@@ -1,0 +1,122 @@
+# Compiler files
+cache/
+out/
+
+# Ignores development broadcast logs
+!/broadcast
+/broadcast/*/31337/
+/broadcast/**/dry-run/
+
+# Docs
+docs/
+
+
+# 依赖库（lib 目录）
+lib/
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+
+# 日志文件
+*.log
+*.log.*
+
+# 临时文件
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# IDE 和编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node.js 相关（如果有前端部分）
+node_modules/
+package-lock.json
+yarn.lock
+
+# 部署相关
+broadcast/
+deployments/
+
+# 测试覆盖率报告
+coverage/
+lcov.info
+
+# Gas 报告
+gas-report.txt
+gas-report.md
+
+# 其他构建产物
+artifacts/
+typechain/
+typechain-types/
+
+# 密钥和配置文件（安全考虑）
+keystore/
+*.key
+*.pem
+*.p12
+
+# 文档生成输出
+docs/_build/
+docs/build/
+
+# 备份文件
+*.bak
+*.backup
+
+# 压缩文件
+*.zip
+*.tar.gz
+*.rar
+
+# 图片文件（除了项目必需的）
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.svg
+*.ico
+*.webp
+
+# 其他二进制文件
+*.exe
+*.dll
+*.so
+*.dylib
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# 配置文件（除了必要的）
+*.toml
+*.yaml
+*.yml
+*.json
+*.xml
+*.ini
+*.cfg
+*.conf
+
+# 脚本文件（除了必要的）
+*.sh
+*.bat
+*.ps1
+
+# 其他文件类型
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
